@@ -1,0 +1,1940 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clínica odontológica de alto padrão. Tratamentos modernos com tecnologia de ponta e equipe especializada. Agende sua consulta e transforme seu sorriso.">
+    <meta name="keywords" content="dentista, clínica odontológica, implantes, clareamento dental, ortodontia, lentes de contato dental, odontologia premium">
+    <meta name="author" content="Odontologia Premium">
+    <meta name="theme-color" content="#1E3A8A">
+    <meta property="og:title" content="Clínica Odontológica Premium | Sorrisos Perfeitos">
+    <meta property="og:description" content="Tratamentos modernos com equipe especializada. Agende sua avaliação.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <title>Clínica Odontológica Premium | Sorrisos Perfeitos com Tecnologia</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper CSS (para carrossel de depoimentos) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <style>
+        :root {
+            --azul-principal: #2563EB;
+            --azul-escuro: #1E3A8A;
+            --azul-medio: #1D4ED8;
+            --azul-claro-botao: #3B82F6;
+            --azul-suave: #DBEAFE;
+            --azul-bg: #EFF6FF;
+            --dourado: #B8924C;
+            --dourado-claro: #D4B87A;
+            --dourado-escuro: #9A7B3A;
+            --branco: #FFFFFF;
+            --cinza-50: #FAFAFA;
+            --cinza-100: #F5F5F5;
+            --cinza-200: #E8E8E8;
+            --cinza-300: #D4D4D4;
+            --cinza-400: #A3A3A3;
+            --cinza-500: #737373;
+            --cinza-600: #525252;
+            --cinza-700: #404040;
+            --cinza-800: #262626;
+            --cinza-900: #171717;
+            --sombra-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+            --sombra-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+            --sombra-lg: 0 12px 40px rgba(0, 0, 0, 0.08);
+            --sombra-xl: 0 20px 60px rgba(0, 0, 0, 0.1);
+            --sombra-dourada: 0 8px 32px rgba(184, 146, 76, 0.2);
+            --border-radius: 16px;
+            --border-radius-sm: 10px;
+            --border-radius-lg: 24px;
+            --transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --transition-fast: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --max-width: 1200px;
+        }
+
+        /* Reset */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--branco);
+            color: var(--cinza-800);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-family: 'Playfair Display', 'Inter', serif;
+            font-weight: 600;
+            color: var(--cinza-900);
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        h2 {
+            font-size: clamp(1.6rem, 3vw, 2.4rem);
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+        h3 {
+            font-size: clamp(1.2rem, 2vw, 1.5rem);
+            font-weight: 600;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-fast);
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 clamp(1rem, 5vw, 2.5rem);
+        }
+
+        /* Botões */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.9rem 1.8rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            white-space: nowrap;
+            letter-spacing: 0.01em;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--azul-principal);
+            color: var(--branco);
+            box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
+        }
+        .btn-primary:hover {
+            background: var(--azul-medio);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(37, 99, 235, 0.45);
+        }
+        .btn-primary:active {
+            transform: translateY(0);
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--azul-principal);
+            border: 2px solid var(--azul-principal);
+        }
+        .btn-outline:hover {
+            background: var(--azul-principal);
+            color: var(--branco);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-dourado {
+            background: var(--dourado);
+            color: var(--branco);
+            box-shadow: var(--sombra-dourada);
+        }
+        .btn-dourado:hover {
+            background: var(--dourado-escuro);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 36px rgba(184, 146, 76, 0.4);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: #fff;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.35);
+            gap: 0.6rem;
+        }
+        .btn-whatsapp:hover {
+            background: #1fb954;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.45);
+        }
+        .btn-whatsapp svg {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+
+        /* Botão flutuante WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 9999;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 24px rgba(37, 211, 102, 0.45);
+            cursor: pointer;
+            transition: var(--transition);
+            animation: pulse-whatsapp 2.5s infinite;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 32px rgba(37, 211, 102, 0.55);
+            animation: none;
+        }
+        .whatsapp-float svg {
+            width: 30px;
+            height: 30px;
+            fill: #fff;
+        }
+        @keyframes pulse-whatsapp {
+            0%,
+            100% {
+                box-shadow: 0 6px 24px rgba(37, 211, 102, 0.45);
+            }
+            50% {
+                box-shadow: 0 6px 40px rgba(37, 211, 102, 0.7), 0 0 0 18px rgba(37, 211, 102, 0);
+            }
+        }
+
+        /* Header / Navegação */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid transparent;
+            transition: var(--transition);
+            padding: 0.6rem 0;
+        }
+        .header.scrolled {
+            border-bottom: 1px solid var(--cinza-200);
+            box-shadow: var(--sombra-sm);
+            padding: 0.4rem 0;
+        }
+        .header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--azul-principal);
+            letter-spacing: -0.01em;
+            flex-shrink: 0;
+        }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--azul-principal);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.2rem;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            list-style: none;
+        }
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--cinza-700);
+            letter-spacing: 0.01em;
+            position: relative;
+            padding: 0.3rem 0;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--dourado);
+            transition: var(--transition-fast);
+            border-radius: 2px;
+        }
+        .nav-links a:hover {
+            color: var(--azul-principal);
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        .nav-cta {
+            background: var(--azul-principal) !important;
+            color: #fff !important;
+            padding: 0.6rem 1.4rem !important;
+            border-radius: 50px !important;
+        }
+        .nav-cta::after {
+            display: none !important;
+        }
+        .nav-cta:hover {
+            background: var(--azul-medio) !important;
+            color: #fff !important;
+            transform: translateY(-1px);
+        }
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 8px;
+            z-index: 1001;
+        }
+        .menu-toggle span {
+            display: block;
+            width: 26px;
+            height: 2.5px;
+            background: var(--cinza-800);
+            border-radius: 3px;
+            transition: var(--transition-fast);
+        }
+        .menu-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .menu-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+            background: linear-gradient(160deg, #fafcfa 0%, #EFF6FF 25%, #f0f7fd 50%, #f8fafd 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -120px;
+            right: -80px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -100px;
+            left: -60px;
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, rgba(30, 58, 138, 0.06) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-content {
+            max-width: 560px;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(37, 99, 235, 0.08);
+            color: var(--azul-escuro);
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.02em;
+        }
+        .hero-badge .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--azul-principal);
+            border-radius: 50%;
+            animation: blink-dot 1.5s infinite;
+        }
+        @keyframes blink-dot {
+            0%,
+            100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.3;
+            }
+        }
+        .hero h1 {
+            margin-bottom: 1rem;
+        }
+        .hero h1 .accent {
+            color: var(--dourado);
+            position: relative;
+        }
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--cinza-600);
+            margin-bottom: 2rem;
+            line-height: 1.7;
+            max-width: 480px;
+        }
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .hero-image-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-image-frame {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            aspect-ratio: 3/4;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--sombra-xl);
+            background: var(--cinza-100);
+        }
+        .hero-image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+        .hero-image-accent {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
+            border: 3px solid var(--azul-principal);
+            border-radius: var(--border-radius-lg);
+            z-index: -1;
+            opacity: 0.6;
+        }
+        .hero-stats-mini {
+            position: absolute;
+            bottom: 30px;
+            left: -30px;
+            background: #fff;
+            padding: 1rem 1.4rem;
+            border-radius: var(--border-radius-sm);
+            box-shadow: var(--sombra-lg);
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--cinza-900);
+            z-index: 3;
+            white-space: nowrap;
+        }
+        .hero-stats-mini .stars {
+            color: #F59E0B;
+            font-size: 0.85rem;
+        }
+
+        /* Seções */
+        .section {
+            padding: 5rem 0;
+            position: relative;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+        .section-header .label {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--azul-principal);
+            margin-bottom: 0.8rem;
+        }
+        .section-header h2 {
+            margin-bottom: 0.8rem;
+        }
+        .section-header p {
+            color: var(--cinza-500);
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+        }
+        .section-bg-light {
+            background: var(--cinza-50);
+        }
+        .section-bg-blue {
+            background: var(--azul-bg);
+        }
+
+        /* Autoridade */
+        .authority-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .authority-card {
+            background: #fff;
+            border-radius: var(--border-radius);
+            padding: 2rem 1.5rem;
+            text-align: center;
+            box-shadow: var(--sombra-sm);
+            transition: var(--transition);
+            border: 1px solid var(--cinza-200);
+        }
+        .authority-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--sombra-lg);
+            border-color: transparent;
+        }
+        .authority-card .icon-circle {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: var(--azul-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            color: var(--azul-principal);
+            font-size: 1.4rem;
+        }
+        .authority-card .count {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--azul-principal);
+            line-height: 1;
+            margin-bottom: 0.3rem;
+        }
+        .authority-card .count-label {
+            font-size: 0.9rem;
+            color: var(--cinza-500);
+            font-weight: 500;
+        }
+        .authority-card.destaque {
+            border: 2px solid var(--azul-principal);
+            position: relative;
+        }
+        .authority-card.destaque::before {
+            content: '★';
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #fff;
+            color: var(--azul-principal);
+            font-size: 1.2rem;
+            padding: 0 8px;
+        }
+
+        /* Sobre */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about-image-wrapper {
+            position: relative;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            aspect-ratio: 4/5;
+            box-shadow: var(--sombra-xl);
+            background: var(--cinza-100);
+        }
+        .about-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .about-content h3 {
+            font-size: 1.3rem;
+            color: var(--azul-principal);
+            margin-bottom: 0.5rem;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+        .about-content h2 {
+            margin-bottom: 1.2rem;
+        }
+        .about-content p {
+            color: var(--cinza-600);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        .about-highlights {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin-bottom: 1.5rem;
+        }
+        .about-highlights span {
+            background: var(--azul-bg);
+            color: var(--azul-principal);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+        }
+        .team-card {
+            text-align: center;
+            transition: var(--transition);
+        }
+        .team-card:hover {
+            transform: translateY(-4px);
+        }
+        .team-card .team-photo {
+            width: 100%;
+            aspect-ratio: 1;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            margin-bottom: 1rem;
+            box-shadow: var(--sombra-md);
+            background: var(--cinza-100);
+        }
+        .team-card .team-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .team-card h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--cinza-900);
+        }
+        .team-card p {
+            font-size: 0.85rem;
+            color: var(--cinza-500);
+        }
+
+        /* Serviços */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .service-card {
+            background: #fff;
+            border-radius: var(--border-radius);
+            padding: 2rem 1.8rem;
+            border: 1px solid var(--cinza-200);
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            text-align: left;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--sombra-xl);
+            border-color: transparent;
+        }
+        .service-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--azul-principal);
+            transform: scaleX(0);
+            transition: var(--transition);
+            border-radius: 0 0 var(--border-radius) var(--border-radius);
+            transform-origin: left;
+        }
+        .service-card:hover::after {
+            transform: scaleX(1);
+        }
+        .service-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: var(--azul-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.2rem;
+            font-size: 1.5rem;
+            color: var(--azul-principal);
+            transition: var(--transition);
+        }
+        .service-card:hover .service-icon {
+            background: var(--azul-principal);
+            color: #fff;
+            border-radius: 50%;
+        }
+        .service-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .service-card p {
+            font-size: 0.9rem;
+            color: var(--cinza-500);
+            line-height: 1.6;
+        }
+
+        /* Antes e Depois */
+        .before-after-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--sombra-xl);
+            cursor: ew-resize;
+            user-select: none;
+            -webkit-user-select: none;
+            aspect-ratio: 16/10;
+            background: var(--cinza-100);
+        }
+        .before-after-wrapper img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            pointer-events: none;
+        }
+        .before-after-wrapper .img-after {
+            clip-path: inset(0 50% 0 0);
+        }
+        .before-after-wrapper .img-before {
+            clip-path: inset(0 0 0 50%);
+        }
+        .slider-handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 4px;
+            background: #fff;
+            cursor: ew-resize;
+            z-index: 5;
+            transform: translateX(-50%);
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+            border-radius: 2px;
+        }
+        .slider-handle::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 40px;
+            height: 40px;
+            background: #fff;
+            border-radius: 50%;
+            box-shadow: var(--sombra-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid var(--azul-principal);
+        }
+        .slider-handle .arrows {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 6;
+            pointer-events: none;
+            color: var(--azul-principal);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        .ba-labels {
+            display: flex;
+            justify-content: space-between;
+            max-width: 800px;
+            margin: 1rem auto 0;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--cinza-600);
+        }
+        .ba-labels span {
+            background: #fff;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            box-shadow: var(--sombra-sm);
+        }
+
+        /* Depoimentos */
+        .testimonials-carousel {
+            max-width: 800px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        .swiper {
+            overflow: visible !important;
+        }
+        .testimonial-card {
+            background: #fff;
+            border-radius: var(--border-radius);
+            padding: 2.5rem 2rem;
+            box-shadow: var(--sombra-md);
+            text-align: center;
+            border: 1px solid var(--cinza-200);
+            transition: var(--transition);
+        }
+        .testimonial-card .stars {
+            color: #F59E0B;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+        .testimonial-card p {
+            font-size: 1.05rem;
+            color: var(--cinza-700);
+            font-style: italic;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        .testimonial-card .author {
+            font-weight: 600;
+            color: var(--cinza-900);
+            font-family: 'Inter', sans-serif;
+        }
+        .testimonial-card .author-role {
+            font-size: 0.85rem;
+            color: var(--cinza-500);
+        }
+        .swiper-pagination-bullet {
+            background: var(--cinza-400);
+            opacity: 0.5;
+        }
+        .swiper-pagination-bullet-active {
+            background: var(--azul-principal);
+            opacity: 1;
+            width: 24px;
+            border-radius: 4px;
+        }
+
+        /* Estrutura da Clínica */
+        .clinic-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+        .clinic-grid .clinic-photo {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            box-shadow: var(--sombra-sm);
+            transition: var(--transition);
+            cursor: pointer;
+            background: var(--cinza-100);
+        }
+        .clinic-grid .clinic-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        .clinic-grid .clinic-photo:hover {
+            box-shadow: var(--sombra-xl);
+        }
+        .clinic-grid .clinic-photo:hover img {
+            transform: scale(1.06);
+        }
+        .clinic-grid .clinic-photo:first-child {
+            grid-column: span 2;
+            aspect-ratio: 16/9;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--azul-escuro) 0%, #0F2554 100%);
+            color: #fff;
+            text-align: center;
+            padding: 4rem 0;
+            border-radius: var(--border-radius-lg);
+            margin: 0 1rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            right: -60px;
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.4) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .cta-section .container {
+            position: relative;
+            z-index: 2;
+            max-width: 650px;
+        }
+        .cta-section h2 {
+            color: #fff;
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            margin-bottom: 0.8rem;
+        }
+        .cta-section p {
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        .cta-urgency {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 0.6rem 1.4rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-top: 1.5rem;
+            animation: subtle-pulse 2s infinite;
+        }
+        @keyframes subtle-pulse {
+            0%,
+            100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.75;
+            }
+        }
+        .cta-urgency .dot-live {
+            width: 10px;
+            height: 10px;
+            background: #FF6B6B;
+            border-radius: 50%;
+            animation: blink-dot 1s infinite;
+        }
+
+        /* Contato */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+        .contact-info h3 {
+            margin-bottom: 1.5rem;
+            font-family: 'Inter', sans-serif;
+        }
+        .contact-info .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.2rem;
+            font-size: 0.95rem;
+            color: var(--cinza-600);
+        }
+        .contact-info .info-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--azul-bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--azul-principal);
+            font-size: 1rem;
+        }
+        .contact-form {
+            background: #fff;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--sombra-lg);
+            border: 1px solid var(--cinza-200);
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.9rem 1.2rem;
+            border: 1px solid var(--cinza-300);
+            border-radius: var(--border-radius-sm);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            transition: var(--transition-fast);
+            background: var(--cinza-50);
+            color: var(--cinza-800);
+            margin-bottom: 1rem;
+            resize: vertical;
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--azul-principal);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+            background: #fff;
+        }
+        .map-placeholder {
+            width: 100%;
+            height: 280px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--sombra-md);
+            background: var(--cinza-200);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--cinza-500);
+            font-weight: 500;
+            border: 1px solid var(--cinza-300);
+        }
+        .map-placeholder iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--cinza-900);
+            color: var(--cinza-400);
+            padding: 3rem 0 1.5rem;
+            font-size: 0.9rem;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer h4 {
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+        .footer a {
+            color: var(--cinza-400);
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: var(--transition-fast);
+        }
+        .footer a:hover {
+            color: #fff;
+        }
+        .footer .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .footer .social-icons a {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-fast);
+            font-size: 1rem;
+        }
+        .footer .social-icons a:hover {
+            background: var(--dourado);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1.5rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--cinza-500);
+        }
+
+        /* Lightbox simples */
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 10000;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .lightbox.active {
+            display: flex;
+        }
+        .lightbox img {
+            max-width: 90vw;
+            max-height: 85vh;
+            border-radius: var(--border-radius);
+            box-shadow: var(--sombra-xl);
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #fff;
+            font-size: 2rem;
+            cursor: pointer;
+            z-index: 10001;
+            background: none;
+            border: none;
+            font-weight: 300;
+        }
+
+        /* Responsivo */
+        @media (max-width: 1024px) {
+            .hero .container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-content {
+                max-width: 100%;
+                order: 2;
+            }
+            .hero-image-wrapper {
+                order: 1;
+                max-width: 340px;
+                margin: 0 auto;
+            }
+            .hero-subtitle {
+                margin: 0 auto 2rem;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .hero-stats-mini {
+                left: 10px;
+                bottom: 10px;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .about-image-wrapper {
+                max-width: 400px;
+                margin: 0 auto;
+            }
+            .authority-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .clinic-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .clinic-grid .clinic-photo:first-child {
+                grid-column: span 2;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: #fff;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 2rem;
+                z-index: 999;
+                font-size: 1.2rem;
+            }
+            .nav-links.active {
+                display: flex;
+            }
+            .menu-toggle {
+                display: flex;
+            }
+        }
+        @media (max-width: 640px) {
+            .authority-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 0.8rem;
+            }
+            .authority-card {
+                padding: 1.2rem 1rem;
+            }
+            .authority-card .count {
+                font-size: 1.8rem;
+            }
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .team-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .clinic-grid {
+                grid-template-columns: 1fr;
+            }
+            .clinic-grid .clinic-photo:first-child {
+                grid-column: span 1;
+            }
+            .hero-stats-mini {
+                display: none;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .footer .social-icons {
+                justify-content: center;
+            }
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero-buttons .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo" aria-label="Clínica Odontológica Premium">
+                <span class="logo-icon">✦</span> OdontoPremium
+            </a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#resultados">Resultados</a></li>
+                    <li><a href="#estrutura">Estrutura</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#contato" class="nav-cta">Agendar Consulta</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="800">
+                <div class="hero-badge">
+                    <span class="dot"></span> Referência em odontologia premium
+                </div>
+                <h1>Sorrisos perfeitos com <span class="accent">tecnologia</span> e cuidado de excelência</h1>
+                <p class="hero-subtitle">Tratamentos modernos com uma equipe especializada para cuidar da sua saúde bucal com o conforto e a segurança que você merece.</p>
+                <div class="hero-buttons">
+                    <a href="#contato" class="btn btn-primary">Agendar Consulta</a>
+                    <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+                        Fale no WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                <div class="hero-image-frame">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=600&h=800&q=80" alt="Dr. Ricardo Almeida - Dentista especialista" loading="eager" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #1E3A8A 0%, #2563EB 50%, #3B82F6 100%)';this.parentElement.innerHTML+='<div style=position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:5rem;opacity:0.3>✦</div>';">
+                </div>
+                <div class="hero-image-accent"></div>
+                <div class="hero-stats-mini">
+                    <span class="stars">★★★★★</span> 4.9/5 · +2.000 pacientes
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Autoridade -->
+    <section class="section section-bg-light" id="autoridade">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="label">Nossa Credibilidade</span>
+                <h2>Reconhecimento e confiança</h2>
+                <p>Números que refletem nosso compromisso com a excelência odontológica</p>
+            </div>
+            <div class="authority-grid">
+                <div class="authority-card destaque" data-aos="fade-up" data-aos-delay="0">
+                    <div class="icon-circle">🏆</div>
+                    <div class="count" data-target="18">0</div>
+                    <div class="count-label">Anos de Experiência</div>
+                </div>
+                <div class="authority-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon-circle">👥</div>
+                    <div class="count" data-target="3200">0</div>
+                    <div class="count-label">Pacientes Atendidos</div>
+                </div>
+                <div class="authority-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon-circle">📜</div>
+                    <div class="count" data-target="12">0</div>
+                    <div class="count-label">Certificações</div>
+                </div>
+                <div class="authority-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="icon-circle">⭐</div>
+                    <div class="count" data-target="98">0</div>
+                    <div class="count-label">% de Satisfação</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre o Dentista + Equipe -->
+    <section class="section" id="sobre">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=600&h=750&q=80" alt="Dr. Ricardo Almeida" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #1E3A8A, #3B82F6)';this.parentElement.innerHTML+='<div style=position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:4rem;opacity:0.25>✦</div>';">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <h3>Especialista</h3>
+                    <h2>Dr. Ricardo Almeida</h2>
+                    <p>Com mais de 18 anos de experiência, o Dr. Ricardo é referência em odontologia estética e reabilitadora. Formado pela USP, com especialização em Implantodontia e Ortodontia pela NYU, traz para cada paciente o que há de mais moderno em tratamentos odontológicos.</p>
+                    <div class="about-highlights">
+                        <span>🎓 USP</span>
+                        <span>🎓 NYU</span>
+                        <span>🏅 CRO-SP</span>
+                        <span>🌟 Invisalign Certified</span>
+                    </div>
+                    <p style="font-weight:500;color:var(--azul-principal);">"Cada sorriso é único, e nosso compromisso é revelar o melhor dele com arte, ciência e tecnologia."</p>
+                </div>
+            </div>
+            <!-- Equipe -->
+            <div style="margin-top:3rem;" data-aos="fade-up">
+                <div class="section-header">
+                    <span class="label">Equipe</span>
+                    <h2>Profissionais altamente qualificados</h2>
+                </div>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&h=400&q=80" alt="Dra. Marina Costa" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #EFF6FF, #DBEAFE)';this.parentElement.innerHTML+='<div style=position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#2563EB;font-size:3rem;opacity:0.3>👩‍⚕️</div>';">
+                        </div>
+                        <h4>Dra. Marina Costa</h4>
+                        <p>Ortodontia & Estética</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=400&h=400&q=80" alt="Dr. Paulo Mendes" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #EFF6FF, #DBEAFE)';this.parentElement.innerHTML+='<div style=position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#2563EB;font-size:3rem;opacity:0.3>👨‍⚕️</div>';">
+                        </div>
+                        <h4>Dr. Paulo Mendes</h4>
+                        <p>Implantodontia</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=400&h=400&q=80" alt="Dra. Sofia Rangel" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #EFF6FF, #DBEAFE)';this.parentElement.innerHTML+='<div style=position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#2563EB;font-size:3rem;opacity:0.3>👩‍⚕️</div>';">
+                        </div>
+                        <h4>Dra. Sofia Rangel</h4>
+                        <p>Periodontia & Prevenção</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="section section-bg-blue" id="servicos">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="label">Nossos Serviços</span>
+                <h2>Tratamentos de excelência</h2>
+                <p>Soluções completas para cada necessidade, com tecnologia de ponta e cuidado personalizado</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon">✨</div>
+                    <h3>Clareamento Dental</h3>
+                    <p>Técnicas avançadas de clareamento a laser para dentes mais brancos em poucas sessões, com segurança e conforto.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">🦷</div>
+                    <h3>Implantes</h3>
+                    <p>Implantes dentários com tecnologia digital e materiais de última geração para restaurar seu sorriso com naturalidade.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">😁</div>
+                    <h3>Ortodontia</h3>
+                    <p>Alinhadores invisíveis e aparelhos estéticos para um sorriso alinhado com discrição e eficiência.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">💎</div>
+                    <h3>Lentes de Contato Dental</h3>
+                    <p>Lentes ultrafinas de porcelana para transformar o formato, cor e tamanho dos dentes com resultados imediatos.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">🪥</div>
+                    <h3>Limpeza e Prevenção</h3>
+                    <p>Profilaxia completa e orientação personalizada para manter sua saúde bucal em dia e prevenir problemas futuros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Antes e Depois -->
+    <section class="section" id="resultados">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="label">Resultados Reais</span>
+                <h2>Antes e depois</h2>
+                <p>Veja a transformação que um sorriso bem cuidado pode proporcionar. Arraste para comparar.</p>
+            </div>
+            <div class="before-after-wrapper" id="beforeAfterSlider" data-aos="fade-up">
+                <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=800&h=500&q=80" alt="Depois do tratamento" class="img-after" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&h=500&q=80" alt="Antes do tratamento" class="img-before" loading="lazy">
+                <div class="slider-handle" id="sliderHandle">
+                    <span class="arrows">⟷</span>
+                </div>
+            </div>
+            <div class="ba-labels">
+                <span>Depois</span>
+                <span>Antes</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section section-bg-light" id="depoimentos">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="label">Depoimentos</span>
+                <h2>O que nossos pacientes dizem</h2>
+                <p>A satisfação de quem confiou em nosso trabalho</p>
+            </div>
+            <div class="testimonials-carousel" data-aos="fade-up">
+                <div class="swiper" id="testimonialsSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="stars">★★★★★</div>
+                                <p>"Minha experiência foi impecável. O Dr. Ricardo transformou completamente meu sorriso com as lentes de contato. O resultado superou minhas expectativas!"</p>
+                                <div class="author">Ana Beatriz S.</div>
+                                <div class="author-role">Paciente há 3 anos</div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="stars">★★★★★</div>
+                                <p>"Ambiente sofisticado, equipe atenciosa e tecnologia de ponta. Fiz implantes e o processo foi muito mais tranquilo do que eu imaginava. Recomendo demais."</p>
+                                <div class="author">Carlos Eduardo M.</div>
+                                <div class="author-role">Paciente desde 2022</div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="stars">★★★★★</div>
+                                <p>"Finalmente encontrei uma clínica que une estética, conforto e profissionalismo. O clareamento foi rápido e o resultado ficou lindo. Voltarei sempre!"</p>
+                                <div class="author">Juliana R.</div>
+                                <div class="author-role">Paciente recente</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estrutura da Clínica -->
+    <section class="section" id="estrutura">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="label">Nossa Estrutura</span>
+                <h2>Ambiente pensado para você</h2>
+                <p>Um consultório moderno, tecnológico e acolhedor para sua total comodidade</p>
+            </div>
+            <div class="clinic-grid" data-aos="fade-up">
+                <div class="clinic-photo">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&h=450&q=80" alt="Consultório odontológico moderno" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #EFF6FF, #DBEAFE)';this.parentElement.innerHTML+='<div style=position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#1E3A8A;font-size:2rem;opacity:0.4>🏥 Consultório Moderno</div>';">
+                </div>
+                <div class="clinic-photo">
+                    <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=600&h=450&q=80" alt="Equipamentos de última geração" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #EFF6FF, #DBEAFE)';this.parentElement.innerHTML+='<div style=position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#1E3A8A;font-size:2rem;opacity:0.4>🦷 Tecnologia</div>';">
+                </div>
+                <div class="clinic-photo">
+                    <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=600&h=450&q=80" alt="Sala de atendimento" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #EFF6FF, #DBEAFE)';this.parentElement.innerHTML+='<div style=position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#1E3A8A;font-size:2rem;opacity:0.4>✨ Conforto</div>';">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Forte -->
+    <section class="section" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-section">
+                <div class="container" style="padding:0;">
+                    <h2>Agende sua avaliação e transforme seu sorriso</h2>
+                    <p>Nossa equipe está pronta para oferecer o melhor tratamento para você. Primeira consulta com avaliação completa.</p>
+                    <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="btn btn-dourado" style="font-size:1.05rem;padding:1rem 2.2rem;">
+                        Quero Agendar Agora
+                    </a>
+                    <div class="cta-urgency">
+                        <span class="dot-live"></span> Vagas limitadas nesta semana
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato e Localização -->
+    <section class="section section-bg-light" id="contato">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="label">Fale Conosco</span>
+                <h2>Localização e contato</h2>
+                <p>Estamos prontos para atendê-lo com todo conforto e segurança</p>
+            </div>
+            <div class="contact-grid">
+                <div data-aos="fade-right">
+                    <div class="contact-info">
+                        <h3>Informações</h3>
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div>Av. Paulista, 2000 - Sala 501<br>Bela Vista, São Paulo - SP</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📞</div>
+                            <div>(11) 99999-9999<br>(11) 3333-4444</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">🕐</div>
+                            <div>Seg a Sex: 8h às 20h<br>Sáb: 8h às 14h</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📧</div>
+                            <div>contato@odontopremium.com.br</div>
+                        </div>
+                    </div>
+                    <div class="map-placeholder" style="margin-top:1.5rem;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1975844224236!2d-46.6526339!3d-23.561354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%202000%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização da clínica"></iframe>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <h3 style="margin-bottom:1.2rem;font-family:'Inter',sans-serif;">Envie uma mensagem</h3>
+                        <input type="text" placeholder="Seu nome completo" required>
+                        <input type="tel" placeholder="Seu telefone / WhatsApp" required>
+                        <input type="email" placeholder="Seu melhor e-mail">
+                        <textarea rows="4" placeholder="Como podemos ajudar?"></textarea>
+                        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:0.5rem;">Enviar Mensagem</button>
+                        <p style="font-size:0.8rem;color:var(--cinza-500);text-align:center;margin-top:0.8rem;">Respondemos em até 2 horas em horário comercial.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo" style="color:#fff;margin-bottom:1rem;display:inline-block;">
+                        <span class="logo-icon" style="background:var(--dourado);">✦</span> OdontoPremium
+                    </a>
+                    <p style="color:var(--cinza-400);max-width:300px;">Excelência em odontologia, unindo tecnologia de ponta, equipe especializada e um atendimento humanizado para transformar sorrisos.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Serviços</h4>
+                    <a href="#servicos">Clareamento</a>
+                    <a href="#servicos">Implantes</a>
+                    <a href="#servicos">Ortodontia</a>
+                    <a href="#servicos">Lentes de Contato</a>
+                    <a href="#servicos">Limpeza</a>
+                </div>
+                <div>
+                    <h4>Links</h4>
+                    <a href="#sobre">Sobre Nós</a>
+                    <a href="#estrutura">Estrutura</a>
+                    <a href="#resultados">Resultados</a>
+                    <a href="#depoimentos">Depoimentos</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">LGPD</a>
+                    <p style="color:var(--cinza-500);margin-top:0.5rem;">CRO-SP 12345</p>
+                    <p style="color:var(--cinza-500);">CNPJ: 00.000.000/0001-00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 OdontoPremium. Todos os direitos reservados. Desenvolvido com excelência.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <img src="" alt="Visualização ampliada" id="lightboxImg">
+    </div>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale pelo WhatsApp" title="Fale pelo WhatsApp">
+        <svg viewBox="0 0 24 24"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js">
+    </script>
+
+    <script>
+        (function() {
+            // Inicializar AOS
+            AOS.init({
+                duration: 700,
+                easing: 'ease-out-cubic',
+                once: true,
+                offset: 60,
+                disable: 'mobile'
+            });
+
+            // GSAP ScrollTrigger
+            gsap.registerPlugin(ScrollTrigger);
+
+            // Animação sutil do hero
+            gsap.from('.hero-image-frame', {
+                y: 40,
+                opacity: 0,
+                duration: 1,
+                ease: 'power3.out',
+                delay: 0.3
+            });
+            gsap.from('.hero-image-accent', {
+                y: 60,
+                opacity: 0,
+                duration: 1,
+                ease: 'power3.out',
+                delay: 0.5
+            });
+
+            // Header scroll
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 60) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            }, { passive: true });
+
+            // Menu mobile
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinks = document.getElementById('navLinks');
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+
+            // Contadores animados
+            const countElements = document.querySelectorAll('.count[data-target]');
+            const observerOptions = { threshold: 0.6 };
+            const countObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const el = entry.target;
+                        const target = parseInt(el.getAttribute('data-target'));
+                        const duration = 2000;
+                        const start = 0;
+                        const startTime = performance.now();
+
+                        function updateCount(timestamp) {
+                            const elapsed = timestamp - startTime;
+                            const progress = Math.min(elapsed / duration, 1);
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            const current = Math.floor(eased * target);
+                            el.textContent = current.toLocaleString('pt-BR');
+                            if (progress < 1) {
+                                requestAnimationFrame(updateCount);
+                            } else {
+                                el.textContent = target.toLocaleString('pt-BR');
+                            }
+                        }
+                        requestAnimationFrame(updateCount);
+                        countObserver.unobserve(el);
+                    }
+                });
+            }, observerOptions);
+            countElements.forEach(el => countObserver.observe(el));
+
+            // Slider Antes/Depois
+            const baSlider = document.getElementById('beforeAfterSlider');
+            const sliderHandle = document.getElementById('sliderHandle');
+            const imgAfter = baSlider.querySelector('.img-after');
+            let isDragging = false;
+
+            function updateSlider(clientX) {
+                const rect = baSlider.getBoundingClientRect();
+                let percentage = ((clientX - rect.left) / rect.width) * 100;
+                percentage = Math.max(5, Math.min(95, percentage));
+                imgAfter.style.clipPath = `inset(0 ${100 - percentage}% 0 0)`;
+                const imgBefore = baSlider.querySelector('.img-before');
+                if (imgBefore) imgBefore.style.clipPath = `inset(0 0 0 ${percentage}%)`;
+                sliderHandle.style.left = percentage + '%';
+            }
+
+            function handleStart(e) {
+                isDragging = true;
+                baSlider.style.cursor = 'ew-resize';
+                e.preventDefault();
+            }
+
+            function handleMove(e) {
+                if (!isDragging) return;
+                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+                updateSlider(clientX);
+            }
+
+            function handleEnd() {
+                isDragging = false;
+                baSlider.style.cursor = 'ew-resize';
+            }
+
+            sliderHandle.addEventListener('mousedown', handleStart);
+            sliderHandle.addEventListener('touchstart', handleStart, { passive: false });
+            baSlider.addEventListener('mousedown', (e) => {
+                if (e.target === sliderHandle || sliderHandle.contains(e.target)) return;
+                handleStart(e);
+            });
+            baSlider.addEventListener('touchstart', (e) => {
+                if (e.target === sliderHandle || sliderHandle.contains(e.target)) return;
+                handleStart(e);
+            }, { passive: false });
+            window.addEventListener('mousemove', handleMove);
+            window.addEventListener('touchmove', handleMove, { passive: false });
+            window.addEventListener('mouseup', handleEnd);
+            window.addEventListener('touchend', handleEnd);
+            // Inicializar na posição 50%
+            updateSlider(baSlider.getBoundingClientRect().left + baSlider.getBoundingClientRect().width / 2);
+
+            // Swiper Depoimentos
+            new Swiper('#testimonialsSwiper', {
+                slidesPerView: 1,
+                spaceBetween: 24,
+                loop: true,
+                autoplay: { delay: 4000, disableOnInteraction: false },
+                pagination: { el: '.swiper-pagination', clickable: true },
+                breakpoints: {
+                    768: { slidesPerView: 2, spaceBetween: 20 }
+                }
+            });
+
+            // Lightbox para fotos da clínica
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxClose = document.getElementById('lightboxClose');
+            document.querySelectorAll('.clinic-photo img').forEach(img => {
+                img.addEventListener('click', () => {
+                    lightbox.classList.add('active');
+                    lightboxImg.src = img.src;
+                    lightboxImg.alt = img.alt;
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox || e.target === lightboxClose) {
+                    lightbox.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            });
+            lightboxClose.addEventListener('click', () => {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                    lightbox.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            });
+
+            // Formulário
+            const contactForm = document.getElementById('contactForm');
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const inputs = contactForm.querySelectorAll('input, textarea');
+                let hasValue = false;
+                inputs.forEach(inp => { if (inp.value.trim()) hasValue = true; });
+                if (hasValue) {
+                    alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
+                    contactForm.reset();
+                } else {
+                    alert('Por favor, preencha ao menos um campo para enviar sua mensagem.');
+                }
+            });
+
+            // Parallax sutil no hero
+            gsap.to('.hero-image-accent', {
+                y: 30,
+                scrollTrigger: {
+                    trigger: '.hero',
+                    start: 'top top',
+                    end: 'bottom top',
+                    scrub: true
+                }
+            });
+
+            // Animação de entrada para cards de serviço com stagger
+            gsap.from('.service-card', {
+                scrollTrigger: {
+                    trigger: '#servicos',
+                    start: 'top 75%',
+                },
+                y: 40,
+                opacity: 0,
+                duration: 0.7,
+                stagger: 0.12,
+                ease: 'power2.out'
+            });
+
+            console.log('✨ OdontoPremium - Landing page carregada com sucesso.');
+        })();
+    </script>
+
+    <!-- Schema.org para SEO Local -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Dentist",
+            "name": "OdontoPremium",
+            "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=800&fit=crop",
+            "description": "Clínica odontológica de alto padrão com tratamentos modernos e equipe especializada.",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Av. Paulista, 2000 - Sala 501",
+                "addressLocality": "São Paulo",
+                "addressRegion": "SP",
+                "postalCode": "01310-200",
+                "addressCountry": "BR"
+            },
+            "telephone": "+5511999999999",
+            "openingHoursSpecification": [
+                { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday",
+                        "Friday"
+                    ], "opens": "08:00", "closes": "20:00" },
+                { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00",
+                    "closes": "14:00" }
+            ],
+            "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3200"
+            }
+        }
+    </script>
+</body>
+</html>
